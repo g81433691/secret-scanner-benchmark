@@ -1,0 +1,16 @@
+*benchmark-output*.txt
+output.json
+report*.json
+report*.jsonl
+lines.csv
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+env*/
+
+*.tar.gz
+*.zip
+tools/
